@@ -33,10 +33,13 @@ def trim(keys, wanted, P, most):
 
 def build(sample=False):
     P, S, T, plan = load('data', 'players.json'), load('data', 'squads.json'), load('data', 'teams.json'), load('sources', 'pack.json')
+    G = load('data', 'grounds.json')
     place = {n['country']: i for i, n in plan['nations'].items()}
     out = {'app': 'second-new-ball-squads', 'v': 1, 'label': plan['label'], 'asOf': plan['asOf'], 'sources': [], 'nations': {}, 'teams': {}, 'comps': {}, 'players': {}}
     used, sides = [], {}
-    dress = lambda t: {k: t[k] for k in ('name', 'short', 'ground', 'city', 'colors') if k in t}
+    def dress(t):
+        d = {k: t[k] for k in ('name', 'short', 'ground', 'city', 'colors') if k in t}
+        return {**d, 'play': G[t['ground']][t['kind']]} if 'ground' in t else d
     nations = {'mar': plan['nations']['mar']} if sample else plan['nations']
     franchises = [] if sample else plan['franchises']
     for i, n in nations.items():

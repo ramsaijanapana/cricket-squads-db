@@ -7,7 +7,9 @@ def pages(titles,section=None):
         if section is not None:q['rvsection']=section
         for t in range(5):
             try:
-                d=json.load(urllib.request.urlopen(urllib.request.Request('https://en.wikipedia.org/w/api.php',data=urllib.parse.urlencode(q).encode(),headers={'User-Agent':'squads-db-builder/1.0'}),timeout=60)); break
+                d=json.load(urllib.request.urlopen(urllib.request.Request('https://en.wikipedia.org/w/api.php',data=urllib.parse.urlencode(q).encode(),headers={'User-Agent':'squads-db-builder/1.0'}),timeout=60))
+                if 'query' not in d: raise RuntimeError(str(d.get('error',d))[:200])
+                break
             except Exception as e: err=e; time.sleep(3*(t+1))
         else: raise err
         return d

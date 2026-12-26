@@ -17,9 +17,10 @@ Download [`packs/world.json`](packs/world.json) and import it as a squad pack wh
 | `data/players.json` | Name, country, birth date, batting hand, bowling style, role, career totals, ratings and ids at Cricsheet, ESPNcricinfo and Wikidata |
 | `data/squads.json` | The players of each team, with the source and date of each squad |
 | `data/teams.json` | Name, short code, ground, city, colours |
+| `data/grounds.json` | How each home ground plays: help for seam and spin, weather, soil, boundaries |
 | `packs/` | The game's import files |
 | `sources/` | Squads typed in from published lists, corrections (`fixes.json`) and pack choices (`pack.json`) |
-| `docs/` | [Pack format](docs/SQUAD_PACK.md), [how ratings are made](docs/RATINGS.md), [sources and dates](docs/SOURCES.md) |
+| `docs/` | [Pack format](docs/SQUAD_PACK.md), [how ratings are made](docs/RATINGS.md), [how grounds are worked out](docs/GROUNDS.md), [sources and dates](docs/SOURCES.md) |
 
 Something unknown is `null`, not guessed. Of the 1,824 players, 447 have no birth date, 492 have no batting hand and 215 have no ball-by-ball record.
 
@@ -32,6 +33,7 @@ python3 tools/fetch.py raw          # Cricsheet matches and people
 python3 tools/scan.py raw raw       # add up every ball
 python3 tools/facts.py raw raw      # birth dates and styles
 python3 tools/build.py raw raw      # players, squads, ratings
+python3 tools/grounds.py raw raw    # pitches and weather
 python3 tools/pack.py               # packs/world.json
 python3 tools/check.py              # must say "No problems found."
 ```

@@ -32,6 +32,11 @@ def person(k, p, today, where):
         need(c in CAREERS and len(v) == 20 and all(isinstance(x, int) and x >= 0 for x in v), f'{at}: career line {c}')
         need(v[2] <= v[1] and v[5] <= v[3] and v[15] <= 10 and v[15] <= v[13], f'{at}: career line {c} does not add up')
 
+PLAY = {**dict.fromkeys('seam pace bounce turn cloud humidity dew rain outfield'.split(), (0, 100)), 'temp': (0, 50), 'straight': (55, 90), 'square': (55, 90)}
+def ground(p, at):
+    need(set(p) == {*PLAY, 'soil'} and p.get('soil') in ('brown', 'red', 'black', 'grey', 'straw'), f'{at}: fields of play or soil')
+    for k, (a, b) in PLAY.items(): need(isinstance(p.get(k), int) and a <= p[k] <= b, f'{at}: {k} is {p.get(k)}')
+
 def database():
     P, S, T = load('data/players.json'), load('data/squads.json'), load('data/teams.json'); today = load('sources/pack.json')['asOf']; club, fr, ids = {}, {}, {}
     for k, p in P.items():
@@ -43,6 +48,12 @@ def database():
             need(k in P, f'squads: {t} lists {k}, who is not in players.json')
             seen = {'club': club, 'franchise': fr}.get(T[t]['kind'])
             if seen is not None: need(k not in seen, f'squads: {k} is in {seen.get(k)} and {t}'); seen[k] = t
+    G = load('data/grounds.json')
+    for t, x in T.items():
+        if 'ground' in x: need(x['kind'] in G.get(x['ground'], {}), f'grounds: nothing for {x["ground"]}, home of {t}')
+    for g, x in G.items():
+        for k in ('club', 'franchise'):
+            if k in x: ground(x[k], f'grounds: {g}')
     used = {k for s in S.values() for k in s['players']}; need(used == set(P), f'players: {len(set(P) - used)} in no squad')
     print(f'data: {len(P)} players, {len(T)} teams')
 
@@ -53,6 +64,7 @@ def pack(path):
     for t, x in d['teams'].items():
         need(1 <= len(x['squad']) <= MAX[t[0]], f'{where}: {t} has {len(x["squad"])} men')
         if 'colors' in x: need(contrast(*x['colors'][:2]) > 1.15, f'{where}: {t} shirt and trim are too alike')
+        if 'play' in x: need('ground' in x, f'{where}: {t} has play without a ground'); ground(x['play'], f'{where}: {t}')
         for k in x['squad']:
             need(k in d['players'], f'{where}: {t} lists {k}, who is missing')
             if t[0] == 'n': need(d['players'][k]['nation'] == t[2:], f'{where}: {k} is not from {t}')

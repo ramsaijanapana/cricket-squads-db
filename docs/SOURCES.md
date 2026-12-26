@@ -6,6 +6,12 @@
 - **Ids:** the [Cricsheet people register](https://cricsheet.org/register/), ODC-BY 1.0, retrieved 26 December 2026.
 - **Birth dates, batting hand, bowling type:** infoboxes of English Wikipedia articles, then [Wikidata](https://www.wikidata.org/) (CC0 1.0), retrieved 26 December 2026. Articles are found through the ESPNcricinfo id. When the two disagree, the infobox is used.
 
+## Grounds
+
+- **Help for seam and spin, outfields:** Cricsheet's matches at each ground, ODC-BY 1.0, retrieved 26 December 2026.
+- **Weather:** climate tables of English Wikipedia's city articles, retrieved 26 December 2026. `sources/grounds.json` names the article for each ground.
+- **Soil, pace, bounce, boundary lengths:** judgement, with no published source. See [GROUNDS.md](GROUNDS.md).
+
 ## Squads
 
 | Teams | Source | Published | Retrieved |

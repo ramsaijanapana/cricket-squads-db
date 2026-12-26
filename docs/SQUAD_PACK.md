@@ -24,7 +24,7 @@ The packs here put England in `mar`, India in `san`, West Indies in `cor`, South
   "sources": [{ "name": "…", "url": "https://…", "licence": "…", "retrieved": "2026-12-26" }],
   "nations": { "mar": { "name": "…", "short": "ABC" } },
   "teams": {
-    "c-mar-0": { "name": "…", "short": "ABC", "ground": "…", "city": "…", "colors": ["#112233", "#ffffff", "#ddaa00"], "squad": ["key-1"] },
+    "c-mar-0": { "name": "…", "short": "ABC", "ground": "…", "city": "…", "play": { "soil": "brown", "seam": 80, "pace": 55, "bounce": 55, "turn": 25, "cloud": 72, "humidity": 65, "dew": 20, "rain": 55, "outfield": 65, "temp": 18, "straight": 70, "square": 65 }, "colors": ["#112233", "#ffffff", "#ddaa00"], "squad": ["key-1"] },
     "n-mar": { "squad": ["key-1"] }
   },
   "comps": { "fc-mar": { "name": "…", "short": "…" } },
@@ -49,6 +49,8 @@ One unknown field, id or bad value refuses the whole file, with a message that s
 - `colors` are three hex values: shirt, trim, accent. Shirt and trim need a contrast above 1.15.
 - Club squads have 1 to 26 men, franchises 11 to 25, national squads 11 to 20. Clubs below 19 are filled up with invented squad players for the roles they lack.
 - A player is in at most one club and one franchise. They may also be in their own nation's squad.
+
+- `play` says how the ground plays, and needs a `ground`. All fields are given, or `play` is left out. `soil` is brown, red, black, grey or straw. `seam`, `pace`, `bounce`, `turn`, `cloud`, `humidity`, `dew`, `rain` and `outfield` are whole numbers from 0 to 100, with 50 as the world average. `temp` is the usual afternoon temperature in Celsius (0 to 50). `straight` and `square` are boundary lengths in metres (55 to 90). Game versions from before this field refuse a pack that has it.
 
 **Players**
 - Key: lower-case letters, digits and hyphens, up to 40 characters.
