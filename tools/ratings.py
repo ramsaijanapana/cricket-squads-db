@@ -81,6 +81,7 @@ class Model:
 
 STRETCH = 1.35                # shrinkage bunches the best together: spread everyone above 58 out again
 LIFT = 7                      # county and state regulars sit lower on this scale than in the game's own world: bring the middle up, leave the best and the tail alone
+BOWL_LIFT = 7                 # good bowlers need this much more for real sides to be bowled out at real scores in the game
 def stretch(v):
     v = v if v < 58 else 58 + (v - 58) * STRETCH
     return v + LIFT * max(0, min(1, (v - 35) / 15)) * max(0, min(1, (76 - v) / 26))
@@ -104,7 +105,7 @@ def batting(m, p, prior):
     return {k: lim(v) for k, v in bat.items()}, core, rel, tilt
 
 def bowling(m, p, prior, spin, speed, wrist):
-    s, rel = m.formats('bowl', p, prior); core = stretch((s['T20'] + s['ODI'] + s['TEST']) / 3); tilt = max(-10, min(10, s['T20'] - s['TEST']))
+    s, rel = m.formats('bowl', p, prior); core = stretch((s['T20'] + s['ODI'] + s['TEST']) / 3); core += BOWL_LIFT * max(0, min(1, (core - 48) / 14)); tilt = max(-10, min(10, s['T20'] - s['TEST']))
     e = n = 0.0
     for f in FMT:
         if p in m.econ[f]:
