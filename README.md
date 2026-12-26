@@ -8,7 +8,7 @@ This is an unofficial fan project. It is not connected with, or approved by, any
 
 ## Use it in the game
 
-Download [`packs/world.json`](packs/world.json) and import it as a squad pack when you start a career. The game has six clubs for each nation, so the pack uses the six with the strongest squads. To pick others, change `"strongest"` in `sources/pack.json` to a list of six team ids and run `python3 tools/pack.py`.
+Download [`packs/world.json`](packs/world.json) and import it as a squad pack when you start a career. It needs a version of the game from 26 December 2026 or later; older ones refuse the file. The game has six clubs for each nation, so the pack uses the six with the strongest squads. To pick others, change `"strongest"` in `sources/pack.json` to a list of six team ids and run `python3 tools/pack.py`.
 
 ## What is in it
 
