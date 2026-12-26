@@ -1,0 +1,1821 @@
+[
+ {
+  "id": "england",
+  "kind": "nation",
+  "country": "",
+  "name": "England",
+  "short": "ENG",
+  "colors": [
+   "#1c2c5b",
+   "#c8102e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "England"
+  ]
+ },
+ {
+  "id": "india",
+  "kind": "nation",
+  "country": "",
+  "name": "India",
+  "short": "IND",
+  "colors": [
+   "#1f6fd1",
+   "#f58220",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "India"
+  ]
+ },
+ {
+  "id": "west-indies",
+  "kind": "nation",
+  "country": "",
+  "name": "West Indies",
+  "short": "WI",
+  "colors": [
+   "#7b0041",
+   "#f9c80e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "West Indies"
+  ]
+ },
+ {
+  "id": "south-africa",
+  "kind": "nation",
+  "country": "",
+  "name": "South Africa",
+  "short": "SA",
+  "colors": [
+   "#0b6b3a",
+   "#f7c600",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "South Africa"
+  ]
+ },
+ {
+  "id": "australia",
+  "kind": "nation",
+  "country": "",
+  "name": "Australia",
+  "short": "AUS",
+  "colors": [
+   "#f7c600",
+   "#0b5a3c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Australia"
+  ]
+ },
+ {
+  "id": "pakistan",
+  "kind": "nation",
+  "country": "",
+  "name": "Pakistan",
+  "short": "PAK",
+  "colors": [
+   "#0c5c36",
+   "#c9d84a",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Pakistan"
+  ]
+ },
+ {
+  "id": "sri-lanka",
+  "kind": "nation",
+  "country": "",
+  "name": "Sri Lanka",
+  "short": "SL",
+  "colors": [
+   "#14318c",
+   "#f2b10e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Sri Lanka"
+  ]
+ },
+ {
+  "id": "new-zealand",
+  "kind": "nation",
+  "country": "",
+  "name": "New Zealand",
+  "short": "NZ",
+  "colors": [
+   "#17181c",
+   "#9aa3a8",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "New Zealand"
+  ]
+ },
+ {
+  "id": "derbyshire",
+  "kind": "club",
+  "country": "England",
+  "name": "Derbyshire",
+  "short": "DER",
+  "ground": "County Ground, Derby",
+  "city": "Derby",
+  "colors": [
+   "#1f3f77",
+   "#c9a227",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Derbyshire"
+  ],
+  "article": "Derbyshire County Cricket Club"
+ },
+ {
+  "id": "durham",
+  "kind": "club",
+  "country": "England",
+  "name": "Durham",
+  "short": "DUR",
+  "ground": "Riverside Ground",
+  "city": "Chester-le-Street",
+  "colors": [
+   "#4b2e83",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Durham"
+  ],
+  "article": "Durham County Cricket Club"
+ },
+ {
+  "id": "essex",
+  "kind": "club",
+  "country": "England",
+  "name": "Essex",
+  "short": "ESS",
+  "ground": "County Ground, Chelmsford",
+  "city": "Chelmsford",
+  "colors": [
+   "#a6192e",
+   "#f0c419",
+   "#12284b"
+  ],
+  "cricsheet": [
+   "Essex"
+  ],
+  "article": "Essex County Cricket Club"
+ },
+ {
+  "id": "glamorgan",
+  "kind": "club",
+  "country": "England",
+  "name": "Glamorgan",
+  "short": "GLA",
+  "ground": "Sophia Gardens",
+  "city": "Cardiff",
+  "colors": [
+   "#12336b",
+   "#f0c419",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Glamorgan"
+  ],
+  "article": "Glamorgan County Cricket Club"
+ },
+ {
+  "id": "gloucestershire",
+  "kind": "club",
+  "country": "England",
+  "name": "Gloucestershire",
+  "short": "GLO",
+  "ground": "County Ground, Bristol",
+  "city": "Bristol",
+  "colors": [
+   "#f0c419",
+   "#1d3c34",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Gloucestershire"
+  ],
+  "article": "Gloucestershire County Cricket Club"
+ },
+ {
+  "id": "hampshire",
+  "kind": "club",
+  "country": "England",
+  "name": "Hampshire",
+  "short": "HAM",
+  "ground": "Rose Bowl",
+  "city": "Southampton",
+  "colors": [
+   "#14284f",
+   "#d4a017",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Hampshire"
+  ],
+  "article": "Hampshire County Cricket Club"
+ },
+ {
+  "id": "kent",
+  "kind": "club",
+  "country": "England",
+  "name": "Kent",
+  "short": "KEN",
+  "ground": "St Lawrence Ground",
+  "city": "Canterbury",
+  "colors": [
+   "#13294b",
+   "#c8ccd0",
+   "#7a1f2b"
+  ],
+  "cricsheet": [
+   "Kent"
+  ],
+  "article": "Kent County Cricket Club"
+ },
+ {
+  "id": "lancashire",
+  "kind": "club",
+  "country": "England",
+  "name": "Lancashire",
+  "short": "LAN",
+  "ground": "Old Trafford",
+  "city": "Manchester",
+  "colors": [
+   "#c8102e",
+   "#1c2c5b",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Lancashire"
+  ],
+  "article": "Lancashire County Cricket Club"
+ },
+ {
+  "id": "leicestershire",
+  "kind": "club",
+  "country": "England",
+  "name": "Leicestershire",
+  "short": "LEI",
+  "ground": "Grace Road",
+  "city": "Leicester",
+  "colors": [
+   "#0f5a3c",
+   "#d7263d",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Leicestershire"
+  ],
+  "article": "Leicestershire County Cricket Club"
+ },
+ {
+  "id": "middlesex",
+  "kind": "club",
+  "country": "England",
+  "name": "Middlesex",
+  "short": "MID",
+  "ground": "Lord's",
+  "city": "London",
+  "colors": [
+   "#152a5e",
+   "#f28ab2",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Middlesex"
+  ],
+  "article": "Middlesex County Cricket Club"
+ },
+ {
+  "id": "northamptonshire",
+  "kind": "club",
+  "country": "England",
+  "name": "Northamptonshire",
+  "short": "NOR",
+  "ground": "County Ground, Northampton",
+  "city": "Northampton",
+  "colors": [
+   "#7a1f3d",
+   "#e5c15a",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Northamptonshire"
+  ],
+  "article": "Northamptonshire County Cricket Club"
+ },
+ {
+  "id": "nottinghamshire",
+  "kind": "club",
+  "country": "England",
+  "name": "Nottinghamshire",
+  "short": "NOT",
+  "ground": "Trent Bridge",
+  "city": "Nottingham",
+  "colors": [
+   "#0d5c3b",
+   "#e8c547",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Nottinghamshire"
+  ],
+  "article": "Nottinghamshire County Cricket Club"
+ },
+ {
+  "id": "somerset",
+  "kind": "club",
+  "country": "England",
+  "name": "Somerset",
+  "short": "SOM",
+  "ground": "County Ground, Taunton",
+  "city": "Taunton",
+  "colors": [
+   "#7a1530",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Somerset"
+  ],
+  "article": "Somerset County Cricket Club"
+ },
+ {
+  "id": "surrey",
+  "kind": "club",
+  "country": "England",
+  "name": "Surrey",
+  "short": "SUR",
+  "ground": "The Oval",
+  "city": "London",
+  "colors": [
+   "#5b3a29",
+   "#d9dde0",
+   "#17181c"
+  ],
+  "cricsheet": [
+   "Surrey"
+  ],
+  "article": "Surrey County Cricket Club"
+ },
+ {
+  "id": "sussex",
+  "kind": "club",
+  "country": "England",
+  "name": "Sussex",
+  "short": "SUS",
+  "ground": "County Ground, Hove",
+  "city": "Hove",
+  "colors": [
+   "#1657a8",
+   "#111820",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Sussex"
+  ],
+  "article": "Sussex County Cricket Club"
+ },
+ {
+  "id": "warwickshire",
+  "kind": "club",
+  "country": "England",
+  "name": "Warwickshire",
+  "short": "WAR",
+  "ground": "Edgbaston",
+  "city": "Birmingham",
+  "colors": [
+   "#13294b",
+   "#f2b10e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Warwickshire",
+   "Birmingham Bears"
+  ],
+  "article": "Warwickshire County Cricket Club"
+ },
+ {
+  "id": "worcestershire",
+  "kind": "club",
+  "country": "England",
+  "name": "Worcestershire",
+  "short": "WOR",
+  "ground": "New Road",
+  "city": "Worcester",
+  "colors": [
+   "#0f5132",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Worcestershire"
+  ],
+  "article": "Worcestershire County Cricket Club"
+ },
+ {
+  "id": "yorkshire",
+  "kind": "club",
+  "country": "England",
+  "name": "Yorkshire",
+  "short": "YOR",
+  "ground": "Headingley",
+  "city": "Leeds",
+  "colors": [
+   "#14305e",
+   "#8fc1e8",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Yorkshire"
+  ],
+  "article": "Yorkshire County Cricket Club"
+ },
+ {
+  "id": "new-south-wales",
+  "kind": "club",
+  "country": "Australia",
+  "name": "New South Wales",
+  "short": "NSW",
+  "ground": "Sydney Cricket Ground",
+  "city": "Sydney",
+  "colors": [
+   "#5fb0e5",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "New South Wales"
+  ],
+  "article": "New South Wales cricket team"
+ },
+ {
+  "id": "queensland",
+  "kind": "club",
+  "country": "Australia",
+  "name": "Queensland",
+  "short": "QLD",
+  "ground": "The Gabba",
+  "city": "Brisbane",
+  "colors": [
+   "#7a1530",
+   "#f0c419",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Queensland"
+  ],
+  "article": "Queensland cricket team"
+ },
+ {
+  "id": "south-australia",
+  "kind": "club",
+  "country": "Australia",
+  "name": "South Australia",
+  "short": "SAU",
+  "ground": "Adelaide Oval",
+  "city": "Adelaide",
+  "colors": [
+   "#c8102e",
+   "#f2c12e",
+   "#14284f"
+  ],
+  "cricsheet": [
+   "South Australia"
+  ],
+  "article": "South Australia cricket team"
+ },
+ {
+  "id": "tasmania",
+  "kind": "club",
+  "country": "Australia",
+  "name": "Tasmania",
+  "short": "TAS",
+  "ground": "Bellerive Oval",
+  "city": "Hobart",
+  "colors": [
+   "#0c5c46",
+   "#f2c12e",
+   "#a6192e"
+  ],
+  "cricsheet": [
+   "Tasmania"
+  ],
+  "article": "Tasmania cricket team"
+ },
+ {
+  "id": "victoria",
+  "kind": "club",
+  "country": "Australia",
+  "name": "Victoria",
+  "short": "VIC",
+  "ground": "Melbourne Cricket Ground",
+  "city": "Melbourne",
+  "colors": [
+   "#14284f",
+   "#d9dde0",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Victoria"
+  ],
+  "article": "Victoria cricket team"
+ },
+ {
+  "id": "western-australia",
+  "kind": "club",
+  "country": "Australia",
+  "name": "Western Australia",
+  "short": "WAU",
+  "ground": "WACA Ground",
+  "city": "Perth",
+  "colors": [
+   "#f2b10e",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Western Australia"
+  ],
+  "article": "Western Australia cricket team"
+ },
+ {
+  "id": "auckland",
+  "kind": "club",
+  "country": "New Zealand",
+  "name": "Auckland Aces",
+  "short": "AUC",
+  "ground": "Eden Park Outer Oval",
+  "city": "Auckland",
+  "colors": [
+   "#1d4e9e",
+   "#d9dde0",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Auckland Aces",
+   "Auckland"
+  ],
+  "article": "Auckland cricket team"
+ },
+ {
+  "id": "canterbury",
+  "kind": "club",
+  "country": "New Zealand",
+  "name": "Canterbury",
+  "short": "CAN",
+  "ground": "Hagley Oval",
+  "city": "Christchurch",
+  "colors": [
+   "#c8102e",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Canterbury"
+  ],
+  "article": "Canterbury cricket team"
+ },
+ {
+  "id": "central-districts",
+  "kind": "club",
+  "country": "New Zealand",
+  "name": "Central Stags",
+  "short": "CEN",
+  "ground": "McLean Park",
+  "city": "Napier",
+  "colors": [
+   "#0f5a3c",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Central Stags",
+   "Central Districts"
+  ],
+  "article": "Central Districts cricket team"
+ },
+ {
+  "id": "northern-districts",
+  "kind": "club",
+  "country": "New Zealand",
+  "name": "Northern Districts",
+  "short": "NDI",
+  "ground": "Seddon Park",
+  "city": "Hamilton",
+  "colors": [
+   "#7a1530",
+   "#17181c",
+   "#f2c12e"
+  ],
+  "cricsheet": [
+   "Northern Districts",
+   "Northern Brave",
+   "Northern Knights"
+  ],
+  "article": "Northern Districts cricket team"
+ },
+ {
+  "id": "otago",
+  "kind": "club",
+  "country": "New Zealand",
+  "name": "Otago Volts",
+  "short": "OTA",
+  "ground": "University Oval",
+  "city": "Dunedin",
+  "colors": [
+   "#14284f",
+   "#f2b10e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Otago Volts",
+   "Otago"
+  ],
+  "article": "Otago cricket team"
+ },
+ {
+  "id": "wellington",
+  "kind": "club",
+  "country": "New Zealand",
+  "name": "Wellington Firebirds",
+  "short": "WEL",
+  "ground": "Basin Reserve",
+  "city": "Wellington",
+  "colors": [
+   "#f2c12e",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Wellington Firebirds",
+   "Wellington"
+  ],
+  "article": "Wellington cricket team"
+ },
+ {
+  "id": "andhra",
+  "kind": "club",
+  "country": "India",
+  "name": "Andhra",
+  "short": "AND",
+  "ground": "Dr YSR ACA-VDCA Stadium",
+  "city": "Visakhapatnam",
+  "colors": [
+   "#1d6fb8",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Andhra"
+  ],
+  "article": "Andhra cricket team"
+ },
+ {
+  "id": "assam",
+  "kind": "club",
+  "country": "India",
+  "name": "Assam",
+  "short": "ASM",
+  "ground": "Barsapara Stadium",
+  "city": "Guwahati",
+  "colors": [
+   "#a6192e",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Assam"
+  ],
+  "article": "Assam cricket team"
+ },
+ {
+  "id": "baroda",
+  "kind": "club",
+  "country": "India",
+  "name": "Baroda",
+  "short": "BRD",
+  "ground": "Kotambi Stadium",
+  "city": "Vadodara",
+  "colors": [
+   "#e2701f",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Baroda"
+  ],
+  "article": "Baroda cricket team"
+ },
+ {
+  "id": "bengal",
+  "kind": "club",
+  "country": "India",
+  "name": "Bengal",
+  "short": "BEN",
+  "ground": "Eden Gardens",
+  "city": "Kolkata",
+  "colors": [
+   "#14284f",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Bengal"
+  ],
+  "article": "Bengal cricket team"
+ },
+ {
+  "id": "chhattisgarh",
+  "kind": "club",
+  "country": "India",
+  "name": "Chhattisgarh",
+  "short": "CHH",
+  "ground": "Shaheed Veer Narayan Singh Stadium",
+  "city": "Raipur",
+  "colors": [
+   "#0d7a5f",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Chhattisgarh"
+  ],
+  "article": "Chhattisgarh cricket team"
+ },
+ {
+  "id": "delhi",
+  "kind": "club",
+  "country": "India",
+  "name": "Delhi",
+  "short": "DEL",
+  "ground": "Arun Jaitley Stadium",
+  "city": "Delhi",
+  "colors": [
+   "#1a237e",
+   "#d32f2f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Delhi"
+  ],
+  "article": "Delhi cricket team"
+ },
+ {
+  "id": "goa",
+  "kind": "club",
+  "country": "India",
+  "name": "Goa",
+  "short": "GOA",
+  "ground": "Goa Cricket Association Ground",
+  "city": "Porvorim",
+  "colors": [
+   "#0c5c46",
+   "#f58220",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Goa"
+  ],
+  "article": "Goa cricket team"
+ },
+ {
+  "id": "gujarat",
+  "kind": "club",
+  "country": "India",
+  "name": "Gujarat",
+  "short": "GUJ",
+  "ground": "Narendra Modi Stadium",
+  "city": "Ahmedabad",
+  "colors": [
+   "#8c1c2f",
+   "#f2b10e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Gujarat"
+  ],
+  "article": "Gujarat cricket team"
+ },
+ {
+  "id": "haryana",
+  "kind": "club",
+  "country": "India",
+  "name": "Haryana",
+  "short": "HAR",
+  "ground": "Chaudhary Bansi Lal Stadium",
+  "city": "Rohtak",
+  "colors": [
+   "#0b6b3a",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Haryana"
+  ],
+  "article": "Haryana cricket team"
+ },
+ {
+  "id": "himachal-pradesh",
+  "kind": "club",
+  "country": "India",
+  "name": "Himachal Pradesh",
+  "short": "HPR",
+  "ground": "HPCA Stadium",
+  "city": "Dharamsala",
+  "colors": [
+   "#c8102e",
+   "#d9dde0",
+   "#14284f"
+  ],
+  "cricsheet": [
+   "Himachal Pradesh"
+  ],
+  "article": "Himachal Pradesh cricket team"
+ },
+ {
+  "id": "hyderabad",
+  "kind": "club",
+  "country": "India",
+  "name": "Hyderabad",
+  "short": "HYD",
+  "ground": "Rajiv Gandhi International Stadium",
+  "city": "Hyderabad",
+  "colors": [
+   "#1d4e9e",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Hyderabad (India)",
+   "Hyderabad"
+  ],
+  "article": "Hyderabad cricket team"
+ },
+ {
+  "id": "jammu-kashmir",
+  "kind": "club",
+  "country": "India",
+  "name": "Jammu & Kashmir",
+  "short": "JKA",
+  "ground": "Sher-i-Kashmir Stadium",
+  "city": "Srinagar",
+  "colors": [
+   "#1657a8",
+   "#c8102e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Jammu & Kashmir"
+  ],
+  "article": "Jammu and Kashmir cricket team"
+ },
+ {
+  "id": "jharkhand",
+  "kind": "club",
+  "country": "India",
+  "name": "Jharkhand",
+  "short": "JHA",
+  "ground": "JSCA International Stadium",
+  "city": "Ranchi",
+  "colors": [
+   "#0f5a3c",
+   "#f58220",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Jharkhand"
+  ],
+  "article": "Jharkhand cricket team"
+ },
+ {
+  "id": "karnataka",
+  "kind": "club",
+  "country": "India",
+  "name": "Karnataka",
+  "short": "KAR",
+  "ground": "M Chinnaswamy Stadium",
+  "city": "Bengaluru",
+  "colors": [
+   "#7a1530",
+   "#f2c12e",
+   "#14284f"
+  ],
+  "cricsheet": [
+   "Karnataka"
+  ],
+  "article": "Karnataka cricket team"
+ },
+ {
+  "id": "kerala",
+  "kind": "club",
+  "country": "India",
+  "name": "Kerala",
+  "short": "KER",
+  "ground": "Greenfield International Stadium",
+  "city": "Thiruvananthapuram",
+  "colors": [
+   "#0d5c3b",
+   "#f2b10e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Keralam",
+   "Kerala"
+  ],
+  "article": "Kerala cricket team"
+ },
+ {
+  "id": "madhya-pradesh",
+  "kind": "club",
+  "country": "India",
+  "name": "Madhya Pradesh",
+  "short": "MPR",
+  "ground": "Holkar Stadium",
+  "city": "Indore",
+  "colors": [
+   "#1d3f8c",
+   "#f58220",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Madhya Pradesh"
+  ],
+  "article": "Madhya Pradesh cricket team"
+ },
+ {
+  "id": "maharashtra",
+  "kind": "club",
+  "country": "India",
+  "name": "Maharashtra",
+  "short": "MAH",
+  "ground": "MCA Stadium",
+  "city": "Pune",
+  "colors": [
+   "#e2701f",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Maharashtra"
+  ],
+  "article": "Maharashtra cricket team"
+ },
+ {
+  "id": "mumbai",
+  "kind": "club",
+  "country": "India",
+  "name": "Mumbai",
+  "short": "MUM",
+  "ground": "Wankhede Stadium",
+  "city": "Mumbai",
+  "colors": [
+   "#14284f",
+   "#c9a227",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Mumbai"
+  ],
+  "article": "Mumbai cricket team"
+ },
+ {
+  "id": "odisha",
+  "kind": "club",
+  "country": "India",
+  "name": "Odisha",
+  "short": "ODI",
+  "ground": "Barabati Stadium",
+  "city": "Cuttack",
+  "colors": [
+   "#1657a8",
+   "#f58220",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Odisha"
+  ],
+  "article": "Odisha cricket team"
+ },
+ {
+  "id": "punjab",
+  "kind": "club",
+  "country": "India",
+  "name": "Punjab",
+  "short": "PUN",
+  "ground": "IS Bindra Stadium",
+  "city": "Mohali",
+  "colors": [
+   "#c8102e",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Punjab"
+  ],
+  "article": "Punjab cricket team (India)"
+ },
+ {
+  "id": "railways",
+  "kind": "club",
+  "country": "India",
+  "name": "Railways",
+  "short": "RLY",
+  "ground": "Karnail Singh Stadium",
+  "city": "Delhi",
+  "colors": [
+   "#7a1f2b",
+   "#d9dde0",
+   "#14284f"
+  ],
+  "cricsheet": [
+   "Railways"
+  ],
+  "article": "Railways cricket team"
+ },
+ {
+  "id": "rajasthan",
+  "kind": "club",
+  "country": "India",
+  "name": "Rajasthan",
+  "short": "RAJ",
+  "ground": "Sawai Mansingh Stadium",
+  "city": "Jaipur",
+  "colors": [
+   "#d5437a",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Rajasthan"
+  ],
+  "article": "Rajasthan cricket team"
+ },
+ {
+  "id": "saurashtra",
+  "kind": "club",
+  "country": "India",
+  "name": "Saurashtra",
+  "short": "SAU",
+  "ground": "Niranjan Shah Stadium",
+  "city": "Rajkot",
+  "colors": [
+   "#f2b10e",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Saurashtra"
+  ],
+  "article": "Saurashtra cricket team"
+ },
+ {
+  "id": "services",
+  "kind": "club",
+  "country": "India",
+  "name": "Services",
+  "short": "SER",
+  "ground": "Palam A Ground",
+  "city": "Delhi",
+  "colors": [
+   "#0b3d2e",
+   "#c8102e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Services"
+  ],
+  "article": "Services cricket team"
+ },
+ {
+  "id": "tamil-nadu",
+  "kind": "club",
+  "country": "India",
+  "name": "Tamil Nadu",
+  "short": "TNA",
+  "ground": "M A Chidambaram Stadium",
+  "city": "Chennai",
+  "colors": [
+   "#f2c12e",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Tamil Nadu"
+  ],
+  "article": "Tamil Nadu cricket team"
+ },
+ {
+  "id": "tripura",
+  "kind": "club",
+  "country": "India",
+  "name": "Tripura",
+  "short": "TRI",
+  "ground": "Maharaja Bir Bikram Stadium",
+  "city": "Agartala",
+  "colors": [
+   "#0d5c3b",
+   "#d32f2f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Tripura"
+  ],
+  "article": "Tripura cricket team"
+ },
+ {
+  "id": "uttar-pradesh",
+  "kind": "club",
+  "country": "India",
+  "name": "Uttar Pradesh",
+  "short": "UPR",
+  "ground": "Ekana Stadium",
+  "city": "Lucknow",
+  "colors": [
+   "#c8102e",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Uttar Pradesh"
+  ],
+  "article": "Uttar Pradesh cricket team"
+ },
+ {
+  "id": "uttarakhand",
+  "kind": "club",
+  "country": "India",
+  "name": "Uttarakhand",
+  "short": "UTT",
+  "ground": "Rajiv Gandhi Stadium",
+  "city": "Dehradun",
+  "colors": [
+   "#0d5c5c",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Uttarakhand"
+  ],
+  "article": "Uttarakhand cricket team"
+ },
+ {
+  "id": "vidarbha",
+  "kind": "club",
+  "country": "India",
+  "name": "Vidarbha",
+  "short": "VID",
+  "ground": "Vidarbha Cricket Association Stadium",
+  "city": "Nagpur",
+  "colors": [
+   "#1d4e9e",
+   "#f58220",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Vidarbha"
+  ],
+  "article": "Vidarbha cricket team"
+ },
+ {
+  "id": "lahore-whites",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "Lahore Whites",
+  "short": "LAH",
+  "ground": "Gaddafi Stadium",
+  "city": "Lahore",
+  "colors": [
+   "#e9ecee",
+   "#0c5c36",
+   "#c8102e"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "fata",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "FATA Region",
+  "short": "FAT",
+  "ground": "Jamrud Sports Complex",
+  "city": "Jamrud",
+  "colors": [
+   "#7a1530",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "karachi-blues",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "Karachi Blues",
+  "short": "KAR",
+  "ground": "National Stadium",
+  "city": "Karachi",
+  "colors": [
+   "#1d4e9e",
+   "#d9dde0",
+   "#ffffff"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "peshawar-blues",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "Peshawar Blues",
+  "short": "PES",
+  "ground": "Arbab Niaz Stadium",
+  "city": "Peshawar",
+  "colors": [
+   "#14549c",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [],
+  "article": "Peshawar cricket team"
+ },
+ {
+  "id": "multan",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "Multan",
+  "short": "MUL",
+  "ground": "Multan Cricket Stadium",
+  "city": "Multan",
+  "colors": [
+   "#0d5c3b",
+   "#e8c547",
+   "#ffffff"
+  ],
+  "cricsheet": [],
+  "article": "Multan cricket team"
+ },
+ {
+  "id": "faisalabad",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "Faisalabad",
+  "short": "FAI",
+  "ground": "Iqbal Stadium",
+  "city": "Faisalabad",
+  "colors": [
+   "#c8102e",
+   "#14284f",
+   "#ffffff"
+  ],
+  "cricsheet": [],
+  "article": "Faisalabad cricket team"
+ },
+ {
+  "id": "islamabad",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "Islamabad",
+  "short": "ISL",
+  "ground": "Diamond Club Ground",
+  "city": "Islamabad",
+  "colors": [
+   "#e2701f",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [],
+  "article": "Islamabad cricket team"
+ },
+ {
+  "id": "sialkot-blues",
+  "kind": "club",
+  "country": "Pakistan",
+  "name": "Sialkot Blues",
+  "short": "SIA",
+  "ground": "Jinnah Stadium",
+  "city": "Sialkot",
+  "colors": [
+   "#1a3a8f",
+   "#c9d84a",
+   "#ffffff"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "lions",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "Lions",
+  "short": "LIO",
+  "ground": "Wanderers Stadium",
+  "city": "Johannesburg",
+  "colors": [
+   "#c8102e",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Lions",
+   "Highveld Lions"
+  ],
+  "article": "Lions cricket team (South Africa)"
+ },
+ {
+  "id": "titans",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "Titans",
+  "short": "TIT",
+  "ground": "SuperSport Park",
+  "city": "Centurion",
+  "colors": [
+   "#1a6fb5",
+   "#c9d3dc",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Titans"
+  ],
+  "article": "Titans cricket team"
+ },
+ {
+  "id": "dolphins",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "Dolphins",
+  "short": "DOL",
+  "ground": "Kingsmead",
+  "city": "Durban",
+  "colors": [
+   "#0b6b5a",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Dolphins"
+  ],
+  "article": "Dolphins cricket team"
+ },
+ {
+  "id": "western-province",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "Western Province",
+  "short": "WPR",
+  "ground": "Newlands",
+  "city": "Cape Town",
+  "colors": [
+   "#1c49b8",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Western Province",
+   "Cape Cobras"
+  ],
+  "article": "Western Province cricket team"
+ },
+ {
+  "id": "warriors",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "Warriors",
+  "short": "WRR",
+  "ground": "St George's Park",
+  "city": "Gqeberha",
+  "colors": [
+   "#17181c",
+   "#c8102e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Warriors"
+  ],
+  "article": "Eastern Province cricket team"
+ },
+ {
+  "id": "knights",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "Knights",
+  "short": "KNI",
+  "ground": "Mangaung Oval",
+  "city": "Bloemfontein",
+  "colors": [
+   "#e2701f",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Knights"
+  ],
+  "article": "Knights cricket team"
+ },
+ {
+  "id": "boland",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "Boland",
+  "short": "BOL",
+  "ground": "Boland Park",
+  "city": "Paarl",
+  "colors": [
+   "#f2b10e",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Boland",
+   "Rocks"
+  ],
+  "article": "Boland cricket team"
+ },
+ {
+  "id": "north-west",
+  "kind": "club",
+  "country": "South Africa",
+  "name": "North West Dragons",
+  "short": "NWD",
+  "ground": "JB Marks Oval",
+  "city": "Potchefstroom",
+  "colors": [
+   "#0d5c3b",
+   "#d32f2f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "North West"
+  ],
+  "article": "North West cricket team"
+ },
+ {
+  "id": "barbados",
+  "kind": "club",
+  "country": "West Indies",
+  "name": "Barbados Pride",
+  "short": "BAR",
+  "ground": "Kensington Oval",
+  "city": "Bridgetown",
+  "colors": [
+   "#1d4e9e",
+   "#f2c12e",
+   "#17181c"
+  ],
+  "cricsheet": [],
+  "article": "Barbados national cricket team"
+ },
+ {
+  "id": "guyana",
+  "kind": "club",
+  "country": "West Indies",
+  "name": "Guyana Harpy Eagles",
+  "short": "GUY",
+  "ground": "Providence Stadium",
+  "city": "Providence",
+  "colors": [
+   "#0d7a3f",
+   "#f2c12e",
+   "#c8102e"
+  ],
+  "cricsheet": [],
+  "article": "Guyana national cricket team"
+ },
+ {
+  "id": "jamaica",
+  "kind": "club",
+  "country": "West Indies",
+  "name": "Jamaica Scorpions",
+  "short": "JAM",
+  "ground": "Sabina Park",
+  "city": "Kingston",
+  "colors": [
+   "#17181c",
+   "#f2c12e",
+   "#0d7a3f"
+  ],
+  "cricsheet": [],
+  "article": "Jamaica national cricket team"
+ },
+ {
+  "id": "leeward-islands",
+  "kind": "club",
+  "country": "West Indies",
+  "name": "Leeward Islands Hurricanes",
+  "short": "LEE",
+  "ground": "Sir Vivian Richards Stadium",
+  "city": "North Sound",
+  "colors": [
+   "#0b7a75",
+   "#e2701f",
+   "#ffffff"
+  ],
+  "cricsheet": [],
+  "article": "Leeward Islands cricket team"
+ },
+ {
+  "id": "trinidad-tobago",
+  "kind": "club",
+  "country": "West Indies",
+  "name": "Trinidad & Tobago Red Force",
+  "short": "TTO",
+  "ground": "Queen's Park Oval",
+  "city": "Port of Spain",
+  "colors": [
+   "#c8102e",
+   "#17181c",
+   "#ffffff"
+  ],
+  "cricsheet": [],
+  "article": "Trinidad and Tobago national cricket team"
+ },
+ {
+  "id": "windward-islands",
+  "kind": "club",
+  "country": "West Indies",
+  "name": "Windward Islands Volcanoes",
+  "short": "WWI",
+  "ground": "Daren Sammy Cricket Ground",
+  "city": "Gros Islet",
+  "colors": [
+   "#0f5a3c",
+   "#f2b10e",
+   "#7a1530"
+  ],
+  "cricsheet": [],
+  "article": "Windward Islands cricket team"
+ },
+ {
+  "id": "colombo",
+  "kind": "club",
+  "country": "Sri Lanka",
+  "name": "Colombo",
+  "short": "COL",
+  "ground": "R. Premadasa Stadium",
+  "city": "Colombo",
+  "colors": [
+   "#1d4e9e",
+   "#f2b10e",
+   "#ffffff"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "dambulla",
+  "kind": "club",
+  "country": "Sri Lanka",
+  "name": "Dambulla",
+  "short": "DAM",
+  "ground": "Rangiri Dambulla Stadium",
+  "city": "Dambulla",
+  "colors": [
+   "#7a1530",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "galle",
+  "kind": "club",
+  "country": "Sri Lanka",
+  "name": "Galle",
+  "short": "GAL",
+  "ground": "Galle International Stadium",
+  "city": "Galle",
+  "colors": [
+   "#0b7a75",
+   "#d9dde0",
+   "#ffffff"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "jaffna",
+  "kind": "club",
+  "country": "Sri Lanka",
+  "name": "Jaffna",
+  "short": "JAF",
+  "ground": "Jaffna Central College Ground",
+  "city": "Jaffna",
+  "colors": [
+   "#c8102e",
+   "#f2c12e",
+   "#17181c"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "kandy",
+  "kind": "club",
+  "country": "Sri Lanka",
+  "name": "Kandy",
+  "short": "KAN",
+  "ground": "Pallekele Stadium",
+  "city": "Kandy",
+  "colors": [
+   "#5b2a86",
+   "#f2c12e",
+   "#ffffff"
+  ],
+  "cricsheet": []
+ },
+ {
+  "id": "sinhalese-sports-club",
+  "kind": "club",
+  "country": "Sri Lanka",
+  "name": "Sinhalese Sports Club",
+  "short": "SSC",
+  "ground": "Sinhalese Sports Club Ground",
+  "city": "Colombo",
+  "colors": [
+   "#14284f",
+   "#d9dde0",
+   "#c8102e"
+  ],
+  "cricsheet": [],
+  "article": "Sinhalese Sports Club"
+ },
+ {
+  "id": "ipl-csk",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Chennai Super Kings",
+  "short": "CSK",
+  "ground": "M A Chidambaram Stadium",
+  "city": "Chennai",
+  "colors": [
+   "#f9cd05",
+   "#1f4fa3",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Chennai Super Kings"
+  ]
+ },
+ {
+  "id": "ipl-mi",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Mumbai Indians",
+  "short": "MI",
+  "ground": "Wankhede Stadium",
+  "city": "Mumbai",
+  "colors": [
+   "#0b4ea2",
+   "#d1ab3e",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Mumbai Indians"
+  ]
+ },
+ {
+  "id": "ipl-rcb",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Royal Challengers Bengaluru",
+  "short": "RCB",
+  "ground": "M Chinnaswamy Stadium",
+  "city": "Bengaluru",
+  "colors": [
+   "#d11f2d",
+   "#16213f",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Royal Challengers Bengaluru"
+  ]
+ },
+ {
+  "id": "ipl-kkr",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Kolkata Knight Riders",
+  "short": "KKR",
+  "ground": "Eden Gardens",
+  "city": "Kolkata",
+  "colors": [
+   "#4b2a86",
+   "#e6bd4b",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Kolkata Knight Riders"
+  ]
+ },
+ {
+  "id": "ipl-srh",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Sunrisers Hyderabad",
+  "short": "SRH",
+  "ground": "Rajiv Gandhi International Stadium",
+  "city": "Hyderabad",
+  "colors": [
+   "#f26522",
+   "#1b1b1b",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Sunrisers Hyderabad"
+  ]
+ },
+ {
+  "id": "ipl-rr",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Rajasthan Royals",
+  "short": "RR",
+  "ground": "Sawai Mansingh Stadium",
+  "city": "Jaipur",
+  "colors": [
+   "#e6398b",
+   "#1d3f94",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Rajasthan Royals"
+  ]
+ },
+ {
+  "id": "ipl-pbks",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Punjab Kings",
+  "short": "PBKS",
+  "ground": "Maharaja Yadavindra Singh Stadium",
+  "city": "New Chandigarh",
+  "colors": [
+   "#dd1f2a",
+   "#c9ccd2",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Punjab Kings"
+  ]
+ },
+ {
+  "id": "ipl-gt",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Gujarat Titans",
+  "short": "GT",
+  "ground": "Narendra Modi Stadium",
+  "city": "Ahmedabad",
+  "colors": [
+   "#1b2a49",
+   "#c9a45c",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Gujarat Titans"
+  ]
+ },
+ {
+  "id": "ipl-lsg",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Lucknow Super Giants",
+  "short": "LSG",
+  "ground": "Ekana Stadium",
+  "city": "Lucknow",
+  "colors": [
+   "#1c57b8",
+   "#f58220",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Lucknow Super Giants"
+  ]
+ },
+ {
+  "id": "ipl-dc",
+  "kind": "franchise",
+  "country": "India",
+  "name": "Delhi Capitals",
+  "short": "DC",
+  "ground": "Arun Jaitley Stadium",
+  "city": "Delhi",
+  "colors": [
+   "#17479e",
+   "#dc2433",
+   "#ffffff"
+  ],
+  "cricsheet": [
+   "Delhi Capitals"
+  ]
+ }
+]

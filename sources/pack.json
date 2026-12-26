@@ -1,0 +1,188 @@
+{
+ "label": "World cricket, December 2026",
+ "asOf": "2026-12-26",
+ "nations": {
+  "mar": {
+   "country": "England",
+   "team": "england",
+   "clubs": "strongest"
+  },
+  "san": {
+   "country": "India",
+   "team": "india",
+   "clubs": "strongest"
+  },
+  "cor": {
+   "country": "West Indies",
+   "team": "west-indies",
+   "clubs": "strongest"
+  },
+  "vel": {
+   "country": "South Africa",
+   "team": "south-africa",
+   "clubs": "strongest"
+  },
+  "aus": {
+   "country": "Australia",
+   "team": "australia",
+   "clubs": "strongest"
+  },
+  "kar": {
+   "country": "Pakistan",
+   "team": "pakistan",
+   "clubs": "strongest"
+  },
+  "ila": {
+   "country": "Sri Lanka",
+   "team": "sri-lanka",
+   "clubs": "strongest"
+  },
+  "het": {
+   "country": "New Zealand",
+   "team": "new-zealand",
+   "clubs": "strongest"
+  }
+ },
+ "franchises": [
+  "ipl-csk",
+  "ipl-mi",
+  "ipl-rcb",
+  "ipl-kkr",
+  "ipl-srh",
+  "ipl-rr",
+  "ipl-pbks",
+  "ipl-gt",
+  "ipl-lsg",
+  "ipl-dc"
+ ],
+ "comps": {
+  "fr": {
+   "name": "Indian Premier League",
+   "short": "IPL"
+  },
+  "wc-T20": {
+   "name": "T20 World Cup",
+   "short": "T20 World Cup"
+  },
+  "wc-ODI": {
+   "name": "One-Day World Cup",
+   "short": "World Cup"
+  },
+  "fc-mar": {
+   "name": "County Championship",
+   "short": "Championship"
+  },
+  "od-mar": {
+   "name": "One-Day Cup",
+   "short": "One-Day Cup"
+  },
+  "t20-mar": {
+   "name": "T20 Blast",
+   "short": "T20 Blast"
+  },
+  "fc-san": {
+   "name": "Ranji Trophy",
+   "short": "Ranji Trophy"
+  },
+  "od-san": {
+   "name": "Vijay Hazare Trophy",
+   "short": "Vijay Hazare"
+  },
+  "t20-san": {
+   "name": "Syed Mushtaq Ali Trophy",
+   "short": "Mushtaq Ali"
+  },
+  "fc-cor": {
+   "name": "West Indies Championship",
+   "short": "WI Championship"
+  },
+  "od-cor": {
+   "name": "Super50 Cup",
+   "short": "Super50 Cup"
+  },
+  "t20-cor": {
+   "name": "West Indies T20",
+   "short": "WI T20"
+  },
+  "fc-vel": {
+   "name": "South Africa 4-Day Series",
+   "short": "SA 4-Day"
+  },
+  "od-vel": {
+   "name": "South Africa One-Day Cup",
+   "short": "SA One-Day"
+  },
+  "t20-vel": {
+   "name": "South Africa T20 Challenge",
+   "short": "SA T20"
+  },
+  "fc-aus": {
+   "name": "Sheffield Shield",
+   "short": "Sheffield Shield"
+  },
+  "od-aus": {
+   "name": "Australia One-Day Cup",
+   "short": "Aus One-Day"
+  },
+  "t20-aus": {
+   "name": "Australia State T20",
+   "short": "Aus T20"
+  },
+  "fc-kar": {
+   "name": "Quaid-e-Azam Trophy",
+   "short": "Quaid-e-Azam"
+  },
+  "od-kar": {
+   "name": "President's Cup",
+   "short": "President's Cup"
+  },
+  "t20-kar": {
+   "name": "Pakistan National T20 Cup",
+   "short": "National T20"
+  },
+  "fc-ila": {
+   "name": "Sri Lanka National Super League",
+   "short": "NSL 4-Day"
+  },
+  "od-ila": {
+   "name": "Sri Lanka One-Day League",
+   "short": "NSL One-Day"
+  },
+  "t20-ila": {
+   "name": "Sri Lanka T20 League",
+   "short": "NSL T20"
+  },
+  "fc-het": {
+   "name": "Plunket Shield",
+   "short": "Plunket Shield"
+  },
+  "od-het": {
+   "name": "Ford Trophy",
+   "short": "Ford Trophy"
+  },
+  "t20-het": {
+   "name": "Super Smash",
+   "short": "Super Smash"
+  }
+ },
+ "sources": [
+  {
+   "name": "Cricsheet match data and people register",
+   "url": "https://cricsheet.org/",
+   "licence": "ODC-BY-1.0",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "name": "Wikidata",
+   "url": "https://www.wikidata.org/",
+   "licence": "CC0-1.0",
+   "retrieved": "2026-12-26"
+  },
+  {
+   "name": "English Wikipedia, facts from player and team pages",
+   "url": "https://en.wikipedia.org/",
+   "licence": "facts only, no text copied",
+   "retrieved": "2026-12-26"
+  }
+ ]
+}

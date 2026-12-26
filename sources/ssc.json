@@ -1,0 +1,19 @@
+{
+ "source": {
+  "name": "Wikipedia, Sinhalese Sports Club current squad",
+  "url": "https://en.wikipedia.org/wiki/Sinhalese_Sports_Club",
+  "published": "2026-10-20",
+  "retrieved": "2026-12-26"
+ },
+ "squads": {
+  "sinhalese-sports-club": [
+   "Kavindu Kulasekara",
+   "Sandun Weerakkody",
+   "Krishan Sanjula",
+   "Himesh Ramanayake",
+   "Kalana Perera",
+   "Kushan Weerakkody",
+   "Akash Senaratne"
+  ]
+ }
+}

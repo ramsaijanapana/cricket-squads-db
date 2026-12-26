@@ -1,0 +1,42 @@
+{
+ "same": {
+  "boland/Imraan Manack": "5ec126fa",
+  "dolphins/Josh Richards": "15531194",
+  "faisalabad/Muhammad Irfan Khan Niazi": "ee95065d",
+  "faisalabad/Shahzad Gul": "a90fd86c",
+  "galle/Milan Rathnayaka": "afe830a2",
+  "galle/Vijaykanth Viyaskanth": "03a83c50",
+  "islamabad/Hasan Nawaz": "26a8b2fe",
+  "karachi-blues/Omair Bin Yousuf": "f8e3c0f8",
+  "knights/Jono Bird": "572f55fb",
+  "north-west/Nealen van Heerden": "ad19dda3",
+  "sialkot-blues/Ammad Butt": "c6a1b1bb",
+  "sialkot-blues/Hassan Ali": "2911de16",
+  "titans/Keagan Lion-Cachet": "aed9ac31",
+  "western-province/Eddie Moore": "6ca6d885",
+  "ipl/Rasikh Salam Dar": "b8527c3d",
+  "ipl/Ravisrinivasan Sai Kishore": "c7a995d3",
+  "ipl/Varun Chakaravarthy": "5b7ab5a9",
+  "ipl/Vyshak Vijaykumar": "54e52590",
+  "ipl/Yudhvir Singh Charak": "4885bbe6",
+  "peshawar-blues/Mohammad Irfan": "new"
+ },
+ "nation": {},
+ "retired": [],
+ "notSriLankan": [
+  "d4550956"
+ ],
+ "facts": {
+  "518d090c": {
+   "full": "Sharafuddeen NM"
+  }
+ },
+ "quit": {
+  "ba607b88": [
+   "TEST"
+  ],
+  "740742ef": [
+   "TEST"
+  ]
+ }
+}
